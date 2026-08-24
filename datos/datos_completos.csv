@@ -1,0 +1,301 @@
+id_venta,fecha_de_venta,cantidad,fruta,unidad,status,id_cliente,id_fruta,nom_fruta,existencia,nombre,precio,ingresos
+1,37:37.7,5,Granada,kg,Completado,2,1,Granada,120,Alejandro Marín,45,225
+2,37:37.7,9,Tuna,kg,Completado,3,4,Tuna,210,Regina Morales,30,270
+3,37:37.7,1,Maracuya,kg,Completado,7,2,Maracuyá,85,Renata Sepúlveda,50,50
+4,37:37.7,10,Mandarina Imperial,kg,Completado,4,17,Mandarina Imperial,200,Esteban Garza,30,300
+5,37:37.7,7,Ciruela Roja,kg,Completado,4,18,Ciruela Roja,170,Esteban Garza,35,245
+6,37:37.7,1,Carambola,kg,Completado,10,9,Carambola,130,Damián Orozco,40,40
+7,37:37.7,3,Guanabana,pieza,Completado,7,11,Guanábana,50,Renata Sepúlveda,80,240
+8,37:37.7,2,Tuna,kg,Cancelado,6,4,Tuna,210,Gabriel Alcocer,30,60
+9,37:37.7,10,Toronja,kg,Completado,6,12,Toronja,180,Gabriel Alcocer,25,250
+10,37:37.7,749,Frambuesa Silvestre,gramos,Completado,1,15,Frambuesa Silvestre,80,Valeria Domínguez,95,71155
+11,37:37.7,9,Higo,kg,Completado,7,3,Higo,140,Renata Sepúlveda,70,630
+12,37:37.7,10,Toronja,kg,Completado,10,12,Toronja,180,Damián Orozco,25,250
+13,37:37.7,4,Maracuya,kg,Completado,2,2,Maracuyá,85,Alejandro Marín,50,200
+14,37:37.7,7,Tuna,kg,Completado,4,4,Tuna,210,Esteban Garza,30,210
+15,37:37.7,3,Pitaya,pieza,Completado,6,6,Pitaya,60,Gabriel Alcocer,110,330
+16,37:37.7,10,Higo,kg,Completado,5,3,Higo,140,Ximena Villalobos,70,700
+17,37:37.7,4,Pitaya,pieza,Cancelado,4,6,Pitaya,60,Esteban Garza,110,440
+18,37:37.7,6,Chicozapote,kg,Completado,9,8,Chicozapote,70,Jimena Palacios,55,330
+19,37:37.7,4,Guanabana,pieza,Completado,1,11,Guanábana,50,Valeria Domínguez,80,320
+20,37:37.7,6,Durazno Amarillo,kg,Completado,4,19,Durazno Amarillo,125,Esteban Garza,45,270
+21,37:37.7,8,Lima,kg,Completado,8,13,Lima,230,Mauricio Cárdenas,20,160
+22,37:37.7,9,Chicozapote,kg,Completado,3,8,Chicozapote,70,Regina Morales,55,495
+23,37:37.7,797,Cereza Negra,gramos,Cancelado,10,14,Cereza Negra,105,Damián Orozco,120,95640
+24,37:37.7,721,Arandano,gramos,Cancelado,4,5,Arándano,95,Esteban Garza,90,64890
+25,37:37.7,3,Tuna,kg,Completado,1,4,Tuna,210,Valeria Domínguez,30,90
+26,37:37.7,2,Manzana Verde,kg,Cancelado,7,20,Manzana Verde,190,Renata Sepúlveda,28,56
+27,37:37.7,741,Frambuesa Silvestre,gramos,Completado,10,15,Frambuesa Silvestre,80,Damián Orozco,95,70395
+28,37:37.7,9,Tuna,kg,Completado,1,4,Tuna,210,Valeria Domínguez,30,270
+29,37:37.7,5,Tuna,kg,Cancelado,6,4,Tuna,210,Gabriel Alcocer,30,150
+30,37:37.7,5,Granada,kg,Completado,8,1,Granada,120,Mauricio Cárdenas,45,225
+31,37:37.7,9,Nispero,kg,Completado,2,10,Níspero,90,Alejandro Marín,35,315
+32,37:37.7,5,Pitaya,pieza,Completado,6,6,Pitaya,60,Gabriel Alcocer,110,550
+33,37:37.7,219,Mora Azul,gramos,Completado,6,16,Mora Azul,150,Gabriel Alcocer,85,18615
+34,37:37.7,4,Nispero,kg,Completado,6,10,Níspero,90,Gabriel Alcocer,35,140
+35,37:37.7,2,Higo,kg,Cancelado,10,3,Higo,140,Damián Orozco,70,140
+36,37:37.7,3,Ciruela Roja,kg,Completado,2,18,Ciruela Roja,170,Alejandro Marín,35,105
+37,37:37.7,3,Ciruela Roja,kg,Completado,8,18,Ciruela Roja,170,Mauricio Cárdenas,35,105
+38,37:37.7,416,Cereza Negra,gramos,Completado,10,14,Cereza Negra,105,Damián Orozco,120,49920
+39,37:37.7,6,Lima,kg,Cancelado,5,13,Lima,230,Ximena Villalobos,20,120
+40,37:37.7,323,Frambuesa Silvestre,gramos,Completado,9,15,Frambuesa Silvestre,80,Jimena Palacios,95,30685
+41,37:37.7,1,Guanabana,pieza,Completado,2,11,Guanábana,50,Alejandro Marín,80,80
+42,37:37.7,2,Granada,kg,Completado,4,1,Granada,120,Esteban Garza,45,90
+43,37:37.7,6,Maracuya,kg,Completado,2,2,Maracuyá,85,Alejandro Marín,50,300
+44,37:37.7,8,Carambola,kg,Completado,4,9,Carambola,130,Esteban Garza,40,320
+45,37:37.7,10,Durazno Amarillo,kg,Cancelado,3,19,Durazno Amarillo,125,Regina Morales,45,450
+46,37:37.7,394,Cereza Negra,gramos,Completado,8,14,Cereza Negra,105,Mauricio Cárdenas,120,47280
+47,37:37.7,7,Toronja,kg,Cancelado,7,12,Toronja,180,Renata Sepúlveda,25,175
+48,37:37.7,1,Tuna,kg,Cancelado,1,4,Tuna,210,Valeria Domínguez,30,30
+49,37:37.7,4,Tuna,kg,Completado,6,4,Tuna,210,Gabriel Alcocer,30,120
+50,37:37.7,343,Frambuesa Silvestre,gramos,Cancelado,9,15,Frambuesa Silvestre,80,Jimena Palacios,95,32585
+51,37:37.7,455,Frambuesa Silvestre,gramos,Completado,5,15,Frambuesa Silvestre,80,Ximena Villalobos,95,43225
+52,37:37.7,1,Tuna,kg,Completado,9,4,Tuna,210,Jimena Palacios,30,30
+53,37:37.7,4,Pitaya,pieza,Cancelado,4,6,Pitaya,60,Esteban Garza,110,440
+54,37:37.7,1,Lima,kg,Completado,4,13,Lima,230,Esteban Garza,20,20
+55,37:37.7,5,Lima,kg,Cancelado,1,13,Lima,230,Valeria Domínguez,20,100
+56,37:37.7,8,Ciruela Roja,kg,Completado,7,18,Ciruela Roja,170,Renata Sepúlveda,35,280
+57,37:37.7,1,Mamey,pieza,Completado,5,7,Mamey,115,Ximena Villalobos,65,65
+58,37:37.7,1,Maracuya,kg,Cancelado,6,2,Maracuyá,85,Gabriel Alcocer,50,50
+59,37:37.7,1,Pitaya,pieza,Completado,9,6,Pitaya,60,Jimena Palacios,110,110
+60,37:37.7,10,Higo,kg,Completado,3,3,Higo,140,Regina Morales,70,700
+61,37:37.7,2,Lima,kg,Completado,4,13,Lima,230,Esteban Garza,20,40
+62,37:37.7,10,Maracuya,kg,Completado,10,2,Maracuyá,85,Damián Orozco,50,500
+63,37:37.7,9,Durazno Amarillo,kg,Completado,10,19,Durazno Amarillo,125,Damián Orozco,45,405
+64,37:37.7,3,Mamey,pieza,Completado,5,7,Mamey,115,Ximena Villalobos,65,195
+65,37:37.7,887,Arandano,gramos,Completado,7,5,Arándano,95,Renata Sepúlveda,90,79830
+66,37:37.7,1,Higo,kg,Cancelado,6,3,Higo,140,Gabriel Alcocer,70,70
+67,37:37.7,2,Tuna,kg,Completado,10,4,Tuna,210,Damián Orozco,30,60
+68,37:37.7,557,Arandano,gramos,Completado,5,5,Arándano,95,Ximena Villalobos,90,50130
+69,37:37.7,5,Toronja,kg,Completado,4,12,Toronja,180,Esteban Garza,25,125
+70,37:37.7,10,Nispero,kg,Completado,9,10,Níspero,90,Jimena Palacios,35,350
+71,37:37.7,2,Nispero,kg,Completado,9,10,Níspero,90,Jimena Palacios,35,70
+72,37:37.7,9,Tuna,kg,Completado,2,4,Tuna,210,Alejandro Marín,30,270
+73,37:37.7,4,Manzana Verde,kg,Completado,5,20,Manzana Verde,190,Ximena Villalobos,28,112
+74,37:37.7,8,Mandarina Imperial,kg,Completado,5,17,Mandarina Imperial,200,Ximena Villalobos,30,240
+75,37:37.7,7,Higo,kg,Completado,1,3,Higo,140,Valeria Domínguez,70,490
+76,37:37.7,2,Guanabana,pieza,Completado,1,11,Guanábana,50,Valeria Domínguez,80,160
+77,37:37.7,7,Ciruela Roja,kg,Completado,8,18,Ciruela Roja,170,Mauricio Cárdenas,35,245
+78,37:37.7,758,Arandano,gramos,Completado,2,5,Arándano,95,Alejandro Marín,90,68220
+79,37:37.7,9,Durazno Amarillo,kg,Completado,6,19,Durazno Amarillo,125,Gabriel Alcocer,45,405
+80,37:37.7,5,Maracuya,kg,Completado,3,2,Maracuyá,85,Regina Morales,50,250
+81,37:37.7,4,Toronja,kg,Completado,1,12,Toronja,180,Valeria Domínguez,25,100
+82,37:37.7,9,Toronja,kg,Cancelado,2,12,Toronja,180,Alejandro Marín,25,225
+83,37:37.7,3,Chicozapote,kg,Completado,3,8,Chicozapote,70,Regina Morales,55,165
+84,37:37.7,3,Granada,kg,Completado,7,1,Granada,120,Renata Sepúlveda,45,135
+85,37:37.7,5,Chicozapote,kg,Completado,7,8,Chicozapote,70,Renata Sepúlveda,55,275
+86,37:37.7,1,Lima,kg,Cancelado,2,13,Lima,230,Alejandro Marín,20,20
+87,37:37.7,558,Frambuesa Silvestre,gramos,Completado,4,15,Frambuesa Silvestre,80,Esteban Garza,95,53010
+88,37:37.7,1,Chicozapote,kg,Completado,4,8,Chicozapote,70,Esteban Garza,55,55
+89,37:37.7,2,Carambola,kg,Completado,6,9,Carambola,130,Gabriel Alcocer,40,80
+90,37:37.7,9,Lima,kg,Completado,9,13,Lima,230,Jimena Palacios,20,180
+91,37:37.7,3,Carambola,kg,Completado,2,9,Carambola,130,Alejandro Marín,40,120
+92,37:37.7,7,Manzana Verde,kg,Completado,2,20,Manzana Verde,190,Alejandro Marín,28,196
+93,37:37.7,820,Cereza Negra,gramos,Completado,6,14,Cereza Negra,105,Gabriel Alcocer,120,98400
+94,37:37.7,3,Mamey,pieza,Completado,10,7,Mamey,115,Damián Orozco,65,195
+95,37:37.7,9,Granada,kg,Completado,7,1,Granada,120,Renata Sepúlveda,45,405
+96,37:37.7,6,Higo,kg,Completado,7,3,Higo,140,Renata Sepúlveda,70,420
+97,37:37.7,9,Nispero,kg,Completado,2,10,Níspero,90,Alejandro Marín,35,315
+98,37:37.7,4,Guanabana,pieza,Completado,7,11,Guanábana,50,Renata Sepúlveda,80,320
+99,37:37.7,4,Mamey,pieza,Cancelado,3,7,Mamey,115,Regina Morales,65,260
+100,37:37.7,10,Manzana Verde,kg,Completado,3,20,Manzana Verde,190,Regina Morales,28,280
+101,37:37.7,5,Granada,kg,Completado,9,1,Granada,120,Jimena Palacios,45,225
+102,37:37.7,10,Durazno Amarillo,kg,Completado,7,19,Durazno Amarillo,125,Renata Sepúlveda,45,450
+103,37:37.7,891,Frambuesa Silvestre,gramos,Completado,8,15,Frambuesa Silvestre,80,Mauricio Cárdenas,95,84645
+104,37:37.7,1,Pitaya,pieza,Completado,8,6,Pitaya,60,Mauricio Cárdenas,110,110
+105,37:37.7,1,Guanabana,pieza,Completado,10,11,Guanábana,50,Damián Orozco,80,80
+106,37:37.7,4,Chicozapote,kg,Completado,5,8,Chicozapote,70,Ximena Villalobos,55,220
+107,37:37.7,8,Chicozapote,kg,Completado,1,8,Chicozapote,70,Valeria Domínguez,55,440
+108,37:37.7,4,Durazno Amarillo,kg,Cancelado,7,19,Durazno Amarillo,125,Renata Sepúlveda,45,180
+109,37:37.7,3,Chicozapote,kg,Completado,7,8,Chicozapote,70,Renata Sepúlveda,55,165
+110,37:37.7,424,Cereza Negra,gramos,Completado,2,14,Cereza Negra,105,Alejandro Marín,120,50880
+111,37:37.7,251,Frambuesa Silvestre,gramos,Completado,9,15,Frambuesa Silvestre,80,Jimena Palacios,95,23845
+112,37:37.7,336,Frambuesa Silvestre,gramos,Cancelado,2,15,Frambuesa Silvestre,80,Alejandro Marín,95,31920
+113,37:37.7,10,Ciruela Roja,kg,Completado,9,18,Ciruela Roja,170,Jimena Palacios,35,350
+114,37:37.7,9,Manzana Verde,kg,Cancelado,8,20,Manzana Verde,190,Mauricio Cárdenas,28,252
+115,37:37.7,362,Frambuesa Silvestre,gramos,Cancelado,9,15,Frambuesa Silvestre,80,Jimena Palacios,95,34390
+116,37:37.7,5,Chicozapote,kg,Cancelado,5,8,Chicozapote,70,Ximena Villalobos,55,275
+117,37:37.7,8,Carambola,kg,Completado,4,9,Carambola,130,Esteban Garza,40,320
+118,37:37.7,5,Chicozapote,kg,Completado,5,8,Chicozapote,70,Ximena Villalobos,55,275
+119,37:37.7,3,Higo,kg,Completado,9,3,Higo,140,Jimena Palacios,70,210
+120,37:37.7,923,Arandano,gramos,Completado,7,5,Arándano,95,Renata Sepúlveda,90,83070
+121,37:37.7,538,Cereza Negra,gramos,Cancelado,7,14,Cereza Negra,105,Renata Sepúlveda,120,64560
+122,37:37.7,4,Mamey,pieza,Cancelado,1,7,Mamey,115,Valeria Domínguez,65,260
+123,37:37.7,10,Granada,kg,Cancelado,10,1,Granada,120,Damián Orozco,45,450
+124,37:37.7,5,Toronja,kg,Cancelado,1,12,Toronja,180,Valeria Domínguez,25,125
+125,37:37.7,9,Ciruela Roja,kg,Completado,7,18,Ciruela Roja,170,Renata Sepúlveda,35,315
+126,37:37.7,7,Carambola,kg,Cancelado,4,9,Carambola,130,Esteban Garza,40,280
+127,37:37.7,4,Guanabana,pieza,Completado,7,11,Guanábana,50,Renata Sepúlveda,80,320
+128,37:37.7,837,Arandano,gramos,Completado,8,5,Arándano,95,Mauricio Cárdenas,90,75330
+129,37:37.7,10,Durazno Amarillo,kg,Completado,7,19,Durazno Amarillo,125,Renata Sepúlveda,45,450
+130,37:37.7,672,Arandano,gramos,Completado,7,5,Arándano,95,Renata Sepúlveda,90,60480
+131,37:37.7,6,Lima,kg,Completado,5,13,Lima,230,Ximena Villalobos,20,120
+132,37:37.7,4,Guanabana,pieza,Completado,6,11,Guanábana,50,Gabriel Alcocer,80,320
+133,37:37.7,2,Carambola,kg,Cancelado,7,9,Carambola,130,Renata Sepúlveda,40,80
+134,37:37.7,6,Maracuya,kg,Completado,9,2,Maracuyá,85,Jimena Palacios,50,300
+135,37:37.7,1,Maracuya,kg,Completado,2,2,Maracuyá,85,Alejandro Marín,50,50
+136,37:37.7,3,Manzana Verde,kg,Completado,1,20,Manzana Verde,190,Valeria Domínguez,28,84
+137,37:37.7,10,Tuna,kg,Completado,8,4,Tuna,210,Mauricio Cárdenas,30,300
+138,37:37.7,3,Toronja,kg,Completado,5,12,Toronja,180,Ximena Villalobos,25,75
+139,37:37.7,2,Nispero,kg,Completado,3,10,Níspero,90,Regina Morales,35,70
+140,37:37.7,7,Durazno Amarillo,kg,Cancelado,5,19,Durazno Amarillo,125,Ximena Villalobos,45,315
+141,37:37.7,10,Higo,kg,Completado,4,3,Higo,140,Esteban Garza,70,700
+142,37:37.7,2,Manzana Verde,kg,Completado,5,20,Manzana Verde,190,Ximena Villalobos,28,56
+143,37:37.7,877,Cereza Negra,gramos,Completado,9,14,Cereza Negra,105,Jimena Palacios,120,105240
+144,37:37.7,1,Guanabana,pieza,Cancelado,9,11,Guanábana,50,Jimena Palacios,80,80
+145,37:37.7,7,Tuna,kg,Completado,8,4,Tuna,210,Mauricio Cárdenas,30,210
+146,37:37.7,645,Arandano,gramos,Completado,8,5,Arándano,95,Mauricio Cárdenas,90,58050
+147,37:37.7,10,Carambola,kg,Cancelado,9,9,Carambola,130,Jimena Palacios,40,400
+148,37:37.7,5,Durazno Amarillo,kg,Completado,7,19,Durazno Amarillo,125,Renata Sepúlveda,45,225
+149,37:37.7,5,Higo,kg,Cancelado,4,3,Higo,140,Esteban Garza,70,350
+150,37:37.7,10,Durazno Amarillo,kg,Cancelado,8,19,Durazno Amarillo,125,Mauricio Cárdenas,45,450
+151,37:37.7,532,Mora Azul,gramos,Completado,1,16,Mora Azul,150,Valeria Domínguez,85,45220
+152,37:37.7,5,Toronja,kg,Completado,4,12,Toronja,180,Esteban Garza,25,125
+153,37:37.7,9,Carambola,kg,Completado,10,9,Carambola,130,Damián Orozco,40,360
+154,37:37.7,4,Higo,kg,Cancelado,4,3,Higo,140,Esteban Garza,70,280
+155,37:37.7,8,Chicozapote,kg,Cancelado,9,8,Chicozapote,70,Jimena Palacios,55,440
+156,37:37.7,5,Higo,kg,Completado,1,3,Higo,140,Valeria Domínguez,70,350
+157,37:37.7,10,Nispero,kg,Completado,4,10,Níspero,90,Esteban Garza,35,350
+158,37:37.7,6,Mandarina Imperial,kg,Cancelado,9,17,Mandarina Imperial,200,Jimena Palacios,30,180
+159,37:37.7,3,Guanabana,pieza,Cancelado,9,11,Guanábana,50,Jimena Palacios,80,240
+160,37:37.7,4,Carambola,kg,Completado,5,9,Carambola,130,Ximena Villalobos,40,160
+161,37:37.7,1,Guanabana,pieza,Completado,4,11,Guanábana,50,Esteban Garza,80,80
+162,37:37.7,483,Mora Azul,gramos,Completado,4,16,Mora Azul,150,Esteban Garza,85,41055
+163,37:37.7,4,Níspero,kg,Completado,4,10,Níspero,90,Esteban Garza,35,140
+164,37:37.7,9,Granada,kg,Completado,5,1,Granada,120,Ximena Villalobos,45,405
+165,37:37.7,9,Maracuyá,kg,Completado,1,2,Maracuyá,85,Valeria Domínguez,50,450
+166,37:37.7,305,Mora Azul,gramos,Completado,3,16,Mora Azul,150,Regina Morales,85,25925
+167,37:37.7,690,Mora Azul,gramos,Cancelado,5,16,Mora Azul,150,Ximena Villalobos,85,58650
+168,37:37.7,5,Maracuyá,kg,Cancelado,3,2,Maracuyá,85,Regina Morales,50,250
+169,37:37.7,8,Lima,kg,Completado,2,13,Lima,230,Alejandro Marín,20,160
+170,37:37.7,352,Arándano,gramos,Completado,1,5,Arándano,95,Valeria Domínguez,90,31680
+171,37:37.7,9,Tuna,kg,Cancelado,4,4,Tuna,210,Esteban Garza,30,270
+172,37:37.7,4,Manzana Verde,kg,Cancelado,10,20,Manzana Verde,190,Damián Orozco,28,112
+173,37:37.7,10,Níspero,kg,Cancelado,8,10,Níspero,90,Mauricio Cárdenas,35,350
+174,37:37.7,1,Manzana Verde,kg,Completado,10,20,Manzana Verde,190,Damián Orozco,28,28
+175,37:37.7,3,Mamey,pieza,Completado,4,7,Mamey,115,Esteban Garza,65,195
+176,37:37.7,5,Pitaya,pieza,Completado,4,6,Pitaya,60,Esteban Garza,110,550
+177,37:37.7,661,Cereza Negra,gramos,Cancelado,1,14,Cereza Negra,105,Valeria Domínguez,120,79320
+178,37:37.7,5,Chicozapote,kg,Completado,1,8,Chicozapote,70,Valeria Domínguez,55,275
+179,37:37.7,4,Higo,kg,Completado,8,3,Higo,140,Mauricio Cárdenas,70,280
+180,37:37.7,4,Mamey,pieza,Completado,10,7,Mamey,115,Damián Orozco,65,260
+181,37:37.7,472,Arándano,gramos,Completado,4,5,Arándano,95,Esteban Garza,90,42480
+182,37:37.7,3,Pitaya,pieza,Completado,1,6,Pitaya,60,Valeria Domínguez,110,330
+183,37:37.7,905,Frambuesa Silvestre,gramos,Completado,2,15,Frambuesa Silvestre,80,Alejandro Marín,95,85975
+184,37:37.7,9,Carambola,kg,Cancelado,7,9,Carambola,130,Renata Sepúlveda,40,360
+185,37:37.7,1,Manzana Verde,kg,Cancelado,2,20,Manzana Verde,190,Alejandro Marín,28,28
+186,37:37.7,5,Manzana Verde,kg,Completado,6,20,Manzana Verde,190,Gabriel Alcocer,28,140
+187,37:37.7,10,Durazno Amarillo,kg,Completado,4,19,Durazno Amarillo,125,Esteban Garza,45,450
+188,37:37.7,1,Durazno Amarillo,kg,Completado,5,19,Durazno Amarillo,125,Ximena Villalobos,45,45
+189,37:37.7,484,Frambuesa Silvestre,gramos,Completado,9,15,Frambuesa Silvestre,80,Jimena Palacios,95,45980
+190,37:37.7,293,Mora Azul,gramos,Cancelado,7,16,Mora Azul,150,Renata Sepúlveda,85,24905
+191,37:37.7,3,Guanábana,pieza,Completado,7,11,Guanábana,50,Renata Sepúlveda,80,240
+192,37:37.7,4,Guanábana,pieza,Cancelado,3,11,Guanábana,50,Regina Morales,80,320
+193,37:37.7,1,Ciruela Roja,kg,Cancelado,7,18,Ciruela Roja,170,Renata Sepúlveda,35,35
+194,37:37.7,6,Carambola,kg,Completado,6,9,Carambola,130,Gabriel Alcocer,40,240
+195,37:37.7,1,Mandarina Imperial,kg,Cancelado,7,17,Mandarina Imperial,200,Renata Sepúlveda,30,30
+196,37:37.7,5,Mamey,pieza,Completado,1,7,Mamey,115,Valeria Domínguez,65,325
+197,37:37.7,978,Frambuesa Silvestre,gramos,Completado,8,15,Frambuesa Silvestre,80,Mauricio Cárdenas,95,92910
+198,37:37.7,3,Ciruela Roja,kg,Completado,5,18,Ciruela Roja,170,Ximena Villalobos,35,105
+199,37:37.7,1,Tuna,kg,Completado,8,4,Tuna,210,Mauricio Cárdenas,30,30
+200,37:37.7,9,Níspero,kg,Completado,3,10,Níspero,90,Regina Morales,35,315
+201,37:37.7,4,Higo,kg,Completado,7,3,Higo,140,Renata Sepúlveda,70,280
+202,37:37.7,710,Arándano,gramos,Completado,2,5,Arándano,95,Alejandro Marín,90,63900
+203,37:37.7,694,Cereza Negra,gramos,Cancelado,5,14,Cereza Negra,105,Ximena Villalobos,120,83280
+204,37:37.7,3,Ciruela Roja,kg,Cancelado,8,18,Ciruela Roja,170,Mauricio Cárdenas,35,105
+205,37:37.7,3,Mandarina Imperial,kg,Completado,10,17,Mandarina Imperial,200,Damián Orozco,30,90
+206,37:37.7,5,Guanábana,pieza,Completado,7,11,Guanábana,50,Renata Sepúlveda,80,400
+207,37:37.7,5,Níspero,kg,Cancelado,1,10,Níspero,90,Valeria Domínguez,35,175
+208,37:37.7,751,Frambuesa Silvestre,gramos,Cancelado,3,15,Frambuesa Silvestre,80,Regina Morales,95,71345
+209,37:37.7,9,Ciruela Roja,kg,Cancelado,6,18,Ciruela Roja,170,Gabriel Alcocer,35,315
+210,37:37.7,2,Mamey,pieza,Cancelado,6,7,Mamey,115,Gabriel Alcocer,65,130
+211,37:37.7,6,Maracuyá,kg,Cancelado,7,2,Maracuyá,85,Renata Sepúlveda,50,300
+212,37:37.7,3,Lima,kg,Cancelado,7,13,Lima,230,Renata Sepúlveda,20,60
+213,37:37.7,10,Mandarina Imperial,kg,Completado,3,17,Mandarina Imperial,200,Regina Morales,30,300
+214,37:37.7,302,Frambuesa Silvestre,gramos,Cancelado,2,15,Frambuesa Silvestre,80,Alejandro Marín,95,28690
+215,37:37.7,870,Cereza Negra,gramos,Completado,3,14,Cereza Negra,105,Regina Morales,120,104400
+216,37:37.7,6,Carambola,kg,Cancelado,8,9,Carambola,130,Mauricio Cárdenas,40,240
+217,37:37.7,5,Guanábana,pieza,Cancelado,2,11,Guanábana,50,Alejandro Marín,80,400
+218,37:37.7,1,Ciruela Roja,kg,Completado,8,18,Ciruela Roja,170,Mauricio Cárdenas,35,35
+219,37:37.7,2,Chicozapote,kg,Cancelado,5,8,Chicozapote,70,Ximena Villalobos,55,110
+220,37:37.7,370,Frambuesa Silvestre,gramos,Completado,2,15,Frambuesa Silvestre,80,Alejandro Marín,95,35150
+221,37:37.7,6,Maracuya,kg,Completado,1,2,Maracuyá,85,Valeria Domínguez,50,300
+222,37:37.7,7,Toronja,kg,Completado,6,12,Toronja,180,Gabriel Alcocer,25,175
+223,37:37.7,779,Cereza Negra,gramos,Completado,9,14,Cereza Negra,105,Jimena Palacios,120,93480
+224,37:37.7,10,Higo,kg,Cancelado,3,3,Higo,140,Regina Morales,70,700
+225,37:37.7,797,Mora Azul,gramos,Completado,4,16,Mora Azul,150,Esteban Garza,85,67745
+226,37:37.7,8,Carambola,kg,Completado,8,9,Carambola,130,Mauricio Cárdenas,40,320
+227,37:37.7,494,Frambuesa Silvestre,gramos,Completado,1,15,Frambuesa Silvestre,80,Valeria Domínguez,95,46930
+228,37:37.7,10,Toronja,kg,Completado,8,12,Toronja,180,Mauricio Cárdenas,25,250
+229,37:37.7,8,Carambola,kg,Completado,7,9,Carambola,130,Renata Sepúlveda,40,320
+230,37:37.7,309,Mora Azul,gramos,Completado,7,16,Mora Azul,150,Renata Sepúlveda,85,26265
+231,37:37.7,10,Toronja,kg,Completado,10,12,Toronja,180,Damián Orozco,25,250
+232,37:37.7,7,Granada,kg,Completado,5,1,Granada,120,Ximena Villalobos,45,315
+233,37:37.7,10,Maracuya,kg,Cancelado,10,2,Maracuyá,85,Damián Orozco,50,500
+234,37:37.7,10,Chicozapote,kg,Completado,5,8,Chicozapote,70,Ximena Villalobos,55,550
+235,37:37.7,5,Manzana Verde,kg,Completado,4,20,Manzana Verde,190,Esteban Garza,28,140
+236,37:37.7,5,Maracuya,kg,Cancelado,2,2,Maracuyá,85,Alejandro Marín,50,250
+237,37:37.7,3,Toronja,kg,Completado,10,12,Toronja,180,Damián Orozco,25,75
+238,37:37.7,4,Guanabana,pieza,Completado,5,11,Guanábana,50,Ximena Villalobos,80,320
+239,37:37.7,6,Ciruela Roja,kg,Completado,3,18,Ciruela Roja,170,Regina Morales,35,210
+240,37:37.7,8,Carambola,kg,Completado,3,9,Carambola,130,Regina Morales,40,320
+241,37:37.7,8,Tuna,kg,Completado,6,4,Tuna,210,Gabriel Alcocer,30,240
+242,37:37.7,9,Lima,kg,Completado,4,13,Lima,230,Esteban Garza,20,180
+243,37:37.7,5,Granada,kg,Completado,7,1,Granada,120,Renata Sepúlveda,45,225
+244,37:37.7,10,Carambola,kg,Cancelado,6,9,Carambola,130,Gabriel Alcocer,40,400
+245,37:37.7,4,Tuna,kg,Cancelado,6,4,Tuna,210,Gabriel Alcocer,30,120
+246,37:37.7,6,Ciruela Roja,kg,Completado,10,18,Ciruela Roja,170,Damián Orozco,35,210
+247,37:37.7,917,Frambuesa Silvestre,gramos,Completado,2,15,Frambuesa Silvestre,80,Alejandro Marín,95,87115
+248,37:37.7,3,Tuna,kg,Completado,7,4,Tuna,210,Renata Sepúlveda,30,90
+249,37:37.7,318,Mora Azul,gramos,Completado,5,16,Mora Azul,150,Ximena Villalobos,85,27030
+250,37:37.7,597,Arandano,gramos,Cancelado,9,5,Arándano,95,Jimena Palacios,90,53730
+251,37:37.7,801,Cereza Negra,gramos,Completado,9,14,Cereza Negra,105,Jimena Palacios,120,96120
+252,37:37.7,8,Tuna,kg,Cancelado,7,4,Tuna,210,Renata Sepúlveda,30,240
+253,37:37.7,4,Toronja,kg,Cancelado,1,12,Toronja,180,Valeria Domínguez,25,100
+254,37:37.7,2,Toronja,kg,Completado,4,12,Toronja,180,Esteban Garza,25,50
+255,37:37.7,7,Maracuya,kg,Completado,6,2,Maracuyá,85,Gabriel Alcocer,50,350
+256,37:37.7,293,Frambuesa Silvestre,gramos,Completado,2,15,Frambuesa Silvestre,80,Alejandro Marín,95,27835
+257,37:37.7,1,Granada,kg,Completado,10,1,Granada,120,Damián Orozco,45,45
+258,37:37.7,4,Durazno Amarillo,kg,Completado,3,19,Durazno Amarillo,125,Regina Morales,45,180
+259,37:37.7,5,Mamey,pieza,Completado,9,7,Mamey,115,Jimena Palacios,65,325
+260,37:37.7,2,Guanabana,pieza,Completado,4,11,Guanábana,50,Esteban Garza,80,160
+261,37:37.7,753,Arandano,gramos,Completado,3,5,Arándano,95,Regina Morales,90,67770
+262,37:37.7,1,Tuna,kg,Completado,3,4,Tuna,210,Regina Morales,30,30
+263,37:37.7,10,Chicozapote,kg,Completado,6,8,Chicozapote,70,Gabriel Alcocer,55,550
+264,37:37.7,1,Carambola,kg,Completado,3,9,Carambola,130,Regina Morales,40,40
+265,37:37.7,2,Mandarina Imperial,kg,Completado,7,17,Mandarina Imperial,200,Renata Sepúlveda,30,60
+266,37:37.7,9,Toronja,kg,Completado,8,12,Toronja,180,Mauricio Cárdenas,25,225
+267,37:37.7,10,Chicozapote,kg,Completado,9,8,Chicozapote,70,Jimena Palacios,55,550
+268,37:37.7,8,Nispero,kg,Completado,9,10,Níspero,90,Jimena Palacios,35,280
+269,37:37.7,7,Lima,kg,Completado,8,13,Lima,230,Mauricio Cárdenas,20,140
+270,37:37.7,2,Higo,kg,Completado,8,3,Higo,140,Mauricio Cárdenas,70,140
+271,37:37.7,3,Higo,kg,Completado,3,3,Higo,140,Regina Morales,70,210
+272,37:37.7,6,Ciruela Roja,kg,Cancelado,10,18,Ciruela Roja,170,Damián Orozco,35,210
+273,37:37.7,8,Nispero,kg,Cancelado,9,10,Níspero,90,Jimena Palacios,35,280
+274,37:37.7,4,Ciruela Roja,kg,Cancelado,2,18,Ciruela Roja,170,Alejandro Marín,35,140
+275,37:37.7,547,Cereza Negra,gramos,Cancelado,4,14,Cereza Negra,105,Esteban Garza,120,65640
+276,37:37.7,6,Tuna,kg,Cancelado,7,4,Tuna,210,Renata Sepúlveda,30,180
+277,37:37.7,3,Toronja,kg,Cancelado,5,12,Toronja,180,Ximena Villalobos,25,75
+278,37:37.7,2,Higo,kg,Cancelado,2,3,Higo,140,Alejandro Marín,70,140
+279,37:37.7,769,Arandano,gramos,Completado,6,5,Arándano,95,Gabriel Alcocer,90,69210
+280,37:37.7,6,Ciruela Roja,kg,Completado,9,18,Ciruela Roja,170,Jimena Palacios,35,210
+281,37:37.7,938,Cereza Negra,gramos,Completado,6,14,Cereza Negra,105,Gabriel Alcocer,120,112560
+282,37:37.7,6,Nispero,kg,Completado,10,10,Níspero,90,Damián Orozco,35,210
+283,37:37.7,2,Mamey,pieza,Cancelado,9,7,Mamey,115,Jimena Palacios,65,130
+284,37:37.7,9,Toronja,kg,Completado,2,12,Toronja,180,Alejandro Marín,25,225
+285,37:37.7,4,Durazno Amarillo,kg,Cancelado,5,19,Durazno Amarillo,125,Ximena Villalobos,45,180
+286,37:37.7,10,Manzana Verde,kg,Completado,9,20,Manzana Verde,190,Jimena Palacios,28,280
+287,37:37.7,3,Granada,kg,Completado,5,1,Granada,120,Ximena Villalobos,45,135
+288,37:37.7,3,Guanabana,pieza,Completado,5,11,Guanábana,50,Ximena Villalobos,80,240
+289,37:37.7,7,Durazno Amarillo,kg,Completado,3,19,Durazno Amarillo,125,Regina Morales,45,315
+290,37:37.7,9,Higo,kg,Completado,1,3,Higo,140,Valeria Domínguez,70,630
+291,37:37.7,549,Frambuesa Silvestre,gramos,Completado,7,15,Frambuesa Silvestre,80,Renata Sepúlveda,95,52155
+292,37:37.7,5,Guanabana,pieza,Completado,5,11,Guanábana,50,Ximena Villalobos,80,400
+293,37:37.7,361,Arandano,gramos,Completado,1,5,Arándano,95,Valeria Domínguez,90,32490
+294,37:37.7,8,Carambola,kg,Cancelado,2,9,Carambola,130,Alejandro Marín,40,320
+295,37:37.7,624,Frambuesa Silvestre,gramos,Completado,10,15,Frambuesa Silvestre,80,Damián Orozco,95,59280
+296,37:37.7,6,Tuna,kg,Cancelado,9,4,Tuna,210,Jimena Palacios,30,180
+297,37:37.7,8,Durazno Amarillo,kg,Completado,5,19,Durazno Amarillo,125,Ximena Villalobos,45,360
+298,37:37.7,10,Lima,kg,Completado,4,13,Lima,230,Esteban Garza,20,200
+299,37:37.7,4,Nispero,kg,Completado,4,10,Níspero,90,Esteban Garza,35,140
+300,37:37.7,6,Nispero,kg,Completado,5,10,Níspero,90,Ximena Villalobos,35,210
